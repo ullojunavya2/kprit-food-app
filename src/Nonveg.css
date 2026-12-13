@@ -1,0 +1,210 @@
+/* ================= GLOBAL ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.nonveg-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #fafafa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= HEADING ================= */
+
+.nonveg-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+  color: #252525;
+  margin-bottom: 12px;
+}
+
+.nonveg-subtitle {
+  text-align: center;
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 40px;
+}
+
+/* ================= PRODUCT GRID ================= */
+
+.nonveg-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* ================= PRODUCT CARD ================= */
+
+.nonveg-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.nonveg-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* ================= IMAGE ================= */
+
+.nonveg-image {
+  width: 100%;
+  height: 210px;
+  position: relative;
+  overflow: hidden;
+  background: #f3f3f3;
+}
+
+.nonveg-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.nonveg-card:hover .nonveg-image img {
+  transform: scale(1.08);
+}
+
+/* Fresh Badge */
+
+.fresh-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #188b45;
+  color: white;
+  padding: 6px 13px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* ================= PRODUCT DETAILS ================= */
+
+.nonveg-details {
+  padding: 18px;
+}
+
+.nonveg-details h3 {
+  font-size: 19px;
+  color: #292929;
+  margin-bottom: 10px;
+}
+
+.nonveg-details > p {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 18px;
+  min-height: 16px;
+}
+
+/* ================= PRICE & BUTTON ================= */
+
+.nonveg-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.nonveg-footer h3 {
+  font-size: 21px;
+  color: #222;
+  margin: 0;
+  font-weight: 700;
+}
+
+.nonveg-footer button {
+  background: white;
+  color: #188b45;
+  border: 1px solid #188b45;
+  padding: 9px 17px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nonveg-footer button:hover {
+  background: #188b45;
+  color: white;
+  box-shadow: 0 4px 12px rgba(24, 139, 69, 0.2);
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1000px) {
+  .nonveg-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .nonveg-container {
+    padding: 35px 4%;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+  .nonveg-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .nonveg-title {
+    font-size: 29px;
+  }
+
+  .nonveg-image {
+    height: 170px;
+  }
+
+  .nonveg-details {
+    padding: 13px;
+  }
+
+  .nonveg-details h3 {
+    font-size: 16px;
+  }
+
+  .nonveg-footer h3 {
+    font-size: 18px;
+  }
+
+  .nonveg-footer button {
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+  .nonveg-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nonveg-image {
+    height: 220px;
+  }
+
+  .nonveg-title {
+    font-size: 25px;
+  }
+}
